@@ -1,0 +1,14 @@
+{
+  "name": "orchard",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@meteora-ag/dynamic-bonding-curve-sdk": "2.0.1",
+    "@solana/web3.js": "^1.98.0",
+    "@solana/spl-token": "^0.4.13",
+    "@vercel/blob": "^3.0.1",
+    "bn.js": "^5.2.1",
+    "bs58": "^6.0.0",
+    "tweetnacl": "^1.0.3"
+  }
+}

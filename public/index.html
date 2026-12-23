@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Orchard · Every coin grows in ZEC</title>
+<meta name="description" content="Orchard is the ZEC launchpad on Solana. Every coin trades against ZEC, and half of all fees flow back to Orchard holders as ZEC.">
+<meta name="theme-color" content="#07080a">
+<meta property="og:title" content="Orchard · Every coin grows in ZEC">
+<meta property="og:description" content="The ZEC launchpad on Solana. Plant a coin, grow it in ZEC, harvest into locked liquidity. Holders earn ZEC from every trade.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="amb"></div><div class="grain"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="pl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#d7dbe2"/><stop offset=".65" stop-color="#8f96a1"/><stop offset="1" stop-color="#eceef2"/></linearGradient>
+    <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe39a"/><stop offset="1" stop-color="#e29e10"/></linearGradient>
+    <symbol id="logo" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18.6" fill="none" stroke="url(#pl)" stroke-width="1.1"/><path d="M12.4 13.6h15.2L12.4 26.4h15.2" fill="none" stroke="url(#pl)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M27.6 13.6c2.4-3.4 6-4 7.2-3.6-.1 2.6-3 5.4-7.2 3.6z" fill="url(#gd)"/><path d="M12.4 26.4c-2.4 3.2-5.8 3.7-7 3.3.1-2.4 2.9-5 7-3.3z" fill="url(#pl)" opacity=".85"/></symbol>
+  </defs>
+</svg>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#/"><svg><use href="#logo"/></svg><span class="plat">Orchard</span></a>
+    <nav class="links">
+      <a href="#/" data-nav="home">Grove</a>
+      <a href="#/plant" data-nav="plant">Plant</a>
+      <a href="#/yield" data-nav="yield">Yield</a>
+      <a href="#/me" data-nav="me">My coins</a>
+    </nav>
+    <div class="navr">
+      <div class="tick"><i></i>ZEC <b id="zecPx">...</b></div>
+      <button class="btn btn-p btn-s" id="wbtn">Connect</button>
+    </div>
+  </div>
+</header>
+<main id="app"></main>
+<footer>
+  <div class="wrap">
+    <div style="display:flex;align-items:center;gap:10px"><svg width="22" height="22"><use href="#logo"/></svg><span>Orchard. The ZEC launchpad on Solana.</span></div>
+    <div style="display:flex;gap:18px"><a href="#/yield">Yield</a><a href="#/plant">Plant</a><a href="https://x.com" target="_blank" rel="noopener" id="xLink">X</a></div>
+  </div>
+</footer>
+<nav class="mnav">
+  <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20V10M10 20V5M16 20v-8M22 20H2"/></svg>Grove</a>
+  <a href="#/plant" data-nav="plant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21v-9M12 12c0-4 3-7 7-7 0 4-3 7-7 7zM12 15c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5z"/></svg>Plant</a>
+  <a href="#/yield" data-nav="yield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8"/><path d="M8.5 9h7l-7 6h7"/></svg>Yield</a>
+  <a href="#/me" data-nav="me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Mine</a>
+</nav>
+<div id="toasts"></div>
+<script src="https://cdn.jsdelivr.net/npm/@solana/web3.js@1.98.4/lib/index.iife.min.js"></script>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
